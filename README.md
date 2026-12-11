@@ -2,6 +2,8 @@
 
 A fictional starting point for the performers, writers and creators design family. Everything about Moss Finch Music is made up: replace it all before you publish.
 
+<p align="center"><strong><a href="https://sebharmsworth.github.io/unremarkable-07-performers-writers-and-creators/">View the live demo</a></strong> · <a href="https://github.com/SebHarmsworth/unremarkable-07-performers-writers-and-creators/generate">Use this template</a></p>
+
 <p align="center">
   <img src="docs/screenshots/desktop.png" alt="Moss Finch Music home page on a laptop" width="72%">
   <img src="docs/screenshots/phone.png" alt="Moss Finch Music home page on a phone" width="22%">

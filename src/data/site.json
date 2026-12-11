@@ -1,0 +1,64 @@
+{
+  "name": "Moss Finch Music",
+  "tagline": "Acoustic songs for listening rooms",
+  "description": "Explore recent work and get in touch about a listening-room set.",
+  "theme": {
+    "preset": "creator-accent"
+  },
+  "header_layout": "centred",
+  "footer_layout": "compact",
+  "mobile_call_bar": false,
+  "nav": [
+    {
+      "label": "Work",
+      "link": "/work/"
+    },
+    {
+      "label": "Dates",
+      "link": "/dates/"
+    },
+    {
+      "label": "Press kit",
+      "link": "/press-kit/"
+    },
+    {
+      "label": "Newsletter",
+      "link": "/newsletter/"
+    },
+    {
+      "label": "About",
+      "link": "/about/"
+    },
+    {
+      "label": "Contact",
+      "link": "/contact/"
+    }
+  ],
+  "main_action": {
+    "label": "Explore the work",
+    "link": "/work/"
+  },
+  "contact": {},
+  "footer": {
+    "text": "Moss Finch Music is a fictional example.",
+    "columns": [
+      {
+        "title": "Site information",
+        "links": [
+          {
+            "label": "Privacy",
+            "link": "/privacy/"
+          },
+          {
+            "label": "Terms",
+            "link": "/terms/"
+          },
+          {
+            "label": "Accessibility",
+            "link": "/accessibility/"
+          }
+        ]
+      }
+    ]
+  }
+}

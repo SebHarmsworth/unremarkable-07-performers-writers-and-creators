@@ -21,8 +21,8 @@ A fictional starting point for the performers, writers and creators design famil
 
 ## What you get
 
-- **Accessible:** 0 accessibility errors on every page (axe, WCAG 2.2 AA), checked on phone and desktop. Keyboard friendly, with clear focus outlines.
-- **Fast:** Lighthouse mobile scores of 99 for performance, 100 for accessibility and 100 for best practice (home page, 10 December 2026).
+- **Accessible:** 0 accessibility errors in automated checks of every page (axe, WCAG 2.2 AA, 15 December 2026), on phone and desktop. Keyboard friendly, with clear focus outlines.
+- **Light:** static pages with very little JavaScript, and photos sized for each screen.
 - **Works everywhere:** phones to wide screens, and menus that work without JavaScript.
 - **UK essentials:** privacy, cookies and terms pages to fill in, business details in the footer, and a check that stops a half-finished site going live.
 - **Yours to run:** edit with Unremarkable CMS, host wherever you like, and keep your site and content in your own GitHub account.
@@ -63,7 +63,7 @@ Work through this list in Unremarkable CMS before you publish. Tick each line as
 
 - [ ] **Placeholders:** the pages have 73 instructions in square brackets: `[fill in: …]`, `[keep one …]` and `[delete …]`. Replace or remove every one. Search each page, and Site settings, for `[` to find them.
 - [ ] **Privacy, Terms and Accessibility pages:** complete them for your business. They are templates, not advice; check anything you're unsure of with an adviser.
-- [ ] **Sample photo:** `public/images/starter-sample.jpg` (an acoustic guitar and notebook in a rehearsal room) is generated and fictional. Upload your own photos in **Images**, describe each one, and update `public/images/credits.md`.
+- [ ] **Sample photo:** The photos in `public/images/` are free Unsplash photos chosen for a fictional example. Upload your own photos in **Images**, describe each one, and update `public/images/credits.md`.
 - [ ] **Forms:** the contact form is off until you add your form address in **Site settings → Form addresses**. Test it once, then check your privacy notice mentions the provider.
 - [ ] **Search engines:** every page except the 404 page starts with **Hide from search engines** switched on, so an unfinished site isn't listed. Switch it off on each page when that page is ready. Leave it on for the thank-you page.
 - [ ] **Website address:** once your site is live, open **Configuration** in the editor's sidebar and replace `[fill in: your website address …]` under `website` with your site's address, such as `https://www.example.co.uk`. The editor then shows **View on your website** on each page it can find.

@@ -1,7 +1,7 @@
 {
   "name": "Moss Finch Music",
   "tagline": "Acoustic songs for listening rooms",
-  "description": "Explore recent work and get in touch about a listening-room set.",
+  "description": "Moss Finch writes and plays acoustic songs for listening rooms, village halls and small theatres. Hear the work, see the dates and book a set.",
   "theme": {
     "preset": "creator-accent"
   },
@@ -35,10 +35,15 @@
     }
   ],
   "main_action": {
-    "label": "Explore the work",
-    "link": "/work/"
+    "label": "Book Moss Finch",
+    "link": "/contact/"
   },
-  "contact": {},
+  "contact": {
+    "email": "bookings@mossfinch.example",
+    "phone": "01632 960214",
+    "address": "8 Hollin Lane, Mereford LE16 0AA",
+    "hours": "Booking enquiries Monday to Friday, 10 to 4"
+  },
   "footer": {
     "text": "Moss Finch Music is a fictional example.",
     "columns": [
@@ -60,5 +65,43 @@
         ]
       }
     ]
-  }
+  },
+  "motion": "subtle",
+  "business": {
+    "type": "EntertainmentBusiness",
+    "street_address": "8 Hollin Lane",
+    "locality": "Mereford",
+    "region": "Leicestershire",
+    "postal_code": "LE16 0AA",
+    "country": "GB",
+    "hours": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "10:00",
+        "closes": "16:00"
+      }
+    ],
+    "legal": {
+      "registered_name": "[fill in: the registered or trading name of the act | example: Moss Finch Music (sole trader)]",
+      "registered_office": "[fill in: the address correspondence is sent to, not a home address unless you accept that | example: 8 Hollin Lane, Mereford LE16 0AA]",
+      "registered_in": "[fill in: where the business is registered, if it is a company | example: England and Wales]",
+      "company_number": "[fill in: company number, or delete if a sole trader | example: 00000000]"
+    }
+  },
+  "social": [
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/"
+    },
+    {
+      "name": "Bandcamp",
+      "url": "https://bandcamp.com/"
+    }
+  ]
 }
